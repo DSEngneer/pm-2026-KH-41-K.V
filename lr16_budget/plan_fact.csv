@@ -1,1 +1,3 @@
 sprint,planned_points,actual_points,planned_cost_per_point,actual_cost_per_point,variance_pct,source_file,note
+1,10,5,9180,18360,100,lr09_forecast/velocity.csv,Частину задачі без узгодження передали іншій команді (ризик RK-01 реалізувався) і половина спринта пішла на з'ясування відповідальності
+2,10,10,9180,9180,0,lr09_forecast/velocity.csv,Відхилення немає: після закріплення відповідального за передані задачі команда закрила рівно ємність варіанта
