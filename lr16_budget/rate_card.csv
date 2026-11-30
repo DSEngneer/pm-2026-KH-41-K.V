@@ -1,1 +1,5 @@
 role,fte,hours,rate,source,note
+PM,0.25,100,570,https://dou.ua/lenta/articles/salary-report-managers-winter-2025/,Middle Project Manager $2193 проти Middle Dev $2500: коефіцієнт 0.88 від ставки Dev
+BA,0.5,200,475,https://dou.ua/goto/Wma2,Медіана Business Analyst $2500 проти загальної медіани розробників $3450: коефіцієнт 0.72
+Dev,1.0,400,650,https://forbes.ua/news/mediana-zarplat-it-rozrobnikiv-zrosla-do-3450-khto-z-ukrainskikh-aytivtsiv-zaroblyae-naybilshe-doslidzhennya-dou-12012026-35431,Базова ставка прайсу: Middle Dev $2500 (DOU зима 2025/2026); найбільша частка годин проєкту
+QA,0.25,100,470,https://dou.ua/lenta/articles/salary-report-qa-winter-2026/,Middle QA $1800 проти Middle Dev $2500: коефіцієнт 0.72
